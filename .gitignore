@@ -1,0 +1,10 @@
+# Carpetas de compilación (Debug)
+bin/
+Debug/
+Release/
+obj/
+# Caché y archivos temporales de Vs Code
+.vs/
+*.user
+*.suo
+*.cache
