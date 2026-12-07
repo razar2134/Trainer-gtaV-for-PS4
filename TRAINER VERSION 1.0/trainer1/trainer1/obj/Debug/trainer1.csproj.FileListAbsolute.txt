@@ -1,0 +1,10 @@
+C:\Users\almac\Documents\trainers\trainer1\trainer1\bin\Debug\trainer1.exe.config
+C:\Users\almac\Documents\trainers\trainer1\trainer1\obj\Debug\trainer1.csprojResolveAssemblyReference.cache
+C:\Users\almac\Documents\trainers\trainer1\trainer1\obj\Debug\trainer1.Properties.Resources.resources
+C:\Users\almac\Documents\trainers\trainer1\trainer1\obj\Debug\trainer1.csproj.GenerateResource.Cache
+C:\Users\almac\Documents\trainers\trainer1\trainer1\obj\Debug\trainer1.Form1.resources
+C:\Users\almac\Documents\trainers\trainer1\trainer1\bin\Debug\trainer1.exe
+C:\Users\almac\Documents\trainers\trainer1\trainer1\bin\Debug\trainer1.pdb
+C:\Users\almac\Documents\trainers\trainer1\trainer1\bin\Debug\libdebug.dll
+C:\Users\almac\Documents\trainers\trainer1\trainer1\obj\Debug\trainer1.exe
+C:\Users\almac\Documents\trainers\trainer1\trainer1\obj\Debug\trainer1.pdb
